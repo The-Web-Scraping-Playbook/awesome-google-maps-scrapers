@@ -88,6 +88,7 @@ Our Website Scraping Analyzer provides the blueprint for Google scraping operati
 | [node-google-search-scraper](https://github.com/thibauts/node-google-search-scraper) | ⭐ 91 | 2019-10-23 | immediate | ❌ No |
 | [gnews-scraper](https://github.com/dstark5/gnews-scraper) | ⭐ 10 | 2023-08-19 | immediate | ❌ No |
 | [GoogleFinanceAPI](https://github.com/Verdenroz/GoogleFinanceAPI) | ⭐ 7 | 2024-12-10 | immediate | ❌ No |
+| [gmapsscraper](https://github.com/gmapsscraper/gmapsscraper) | ⭐ 2 | 2026-05-26 | immediate | ✅ Yes |
 
 
 ### Go
